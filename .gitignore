@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.sqlite3*
+*.pem
+*.key
+config.bat
+node_modules
